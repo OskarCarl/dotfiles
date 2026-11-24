@@ -5,6 +5,7 @@ arch = {
 		"cider",
 		"cuetools",
 		"gimp",
+		"gourou",
 		"gst-libav",
 		"gst-plugins-bad",
 		"gst-plugins-ugly",

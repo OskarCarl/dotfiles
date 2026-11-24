@@ -6,11 +6,14 @@ arch = {
 		"chromium-widevine",
 		"creality-print-bin",
 		"drawio-desktop",
+		"euro-office-bin",
 		"fprintd",
 		"freecad",
+		"glide-browser-bin",
 		"handlr-regex",
 		"helium-browser-bin",
 		"helvum",
+		"inter-font",
 		"keepassxc",
 		"libappindicator",
 		"lf",
@@ -20,6 +23,7 @@ arch = {
 		"nextcloud-client",
 		"noto-fonts-cjk",
 		"noto-fonts-emoji",
+		"openrgb",
 		"opensnitch",
 		"otf-xkcd-font",
 		"piper",
@@ -42,6 +46,7 @@ arch = {
 		"ttf-heuristica",
 		"ttf-jetbrains-mono-nerd",
 		"ttf-ms-win11-auto", "httpdirfs", #required
+		"ttf-mona-sans",
 		"ttf-roboto",
 		"wl-clipboard",
 		"xdg-desktop-portal",
@@ -55,12 +60,19 @@ arch = {
 }
 
 flatpak = {
+	repos = [
+		{ name = "system:artcraft-oci", options = { url = "oci+https://getartcraft.com" } },
+	],
 	packages = [
 		"system:com.github.jeromerobert.pdfarranger",
+		"system:com.todoist.Todoist",
 		"system:de.bund.ausweisapp.ausweisapp2",
+		"system:io.github.tobagin.Ntfyr",
+		"system:me.iepure.devtoolbox",
 		"system:org.gnome.Maps",
 		"system:org.kde.CrowTranslate",
-		"system:org.onlyoffice.desktopeditors",
 		"system:org.signal.Signal",
+		"system:org.telegram.desktop",
+		{ name = "system:ai.storyteller.photocraft", options = { remote = "artcraft-oci" } },
 	]
 }

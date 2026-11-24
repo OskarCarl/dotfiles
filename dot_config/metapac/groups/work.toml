@@ -1,7 +1,8 @@
 arch = {
 	packages = [
-		"python-eduvpn-client",
+		"nextcloud-talk-desktop-bin",
 		"pritunl-client-electron",
+		"python-eduvpn-client",
 		"qemu-desktop",
 		"qemu-emulators-full",
 		"tectonic",

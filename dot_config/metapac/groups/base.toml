@@ -127,6 +127,7 @@ arch = {
 		"udftools",
 		"usb_modeswitch",
 		"usbutils",
+		"vulkan-mesa-layers",
 		"wireplumber",
 		"x86_energy_perf_policy",
 		"xdg-user-dirs",
