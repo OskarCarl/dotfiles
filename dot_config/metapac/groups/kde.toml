@@ -2,7 +2,6 @@ arch = {
 	packages = [
 		"ark",
 		"audex",
-		"colord-kde",
 		"filelight",
 		"flatpak-kcm",
 		"francis",
