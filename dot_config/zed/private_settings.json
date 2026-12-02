@@ -7,6 +7,18 @@
 // custom settings, run the `open default settings` command
 // from the command palette or from `Zed` application menu.
 {
+	"proxy": "",
+	"ssh_connections": [
+		{
+			"host": "swarm0.lan",
+			"args": [],
+			"projects": [
+				{
+					"paths": ["/appdata/iot/openhab/conf/./"],
+				},
+			],
+		},
+	],
 	"cli_default_open_behavior": "existing_window",
 	"semantic_tokens": "combined",
 	"vim": {
@@ -21,6 +33,10 @@
 	"diff_view_style": "split",
 	"relative_line_numbers": "enabled",
 	"agent_servers": {
+		"Vibe": {
+			"type": "custom",
+			"command": "vibe-acp",
+		},
 		"OpenCode": {
 			"favorite_config_option_values": {
 				"model": ["github-copilot/gpt-5.3-codex"],
@@ -44,6 +60,7 @@
 	"tab_size": 4,
 	"soft_wrap": "editor_width",
 	"ui_font_size": 17,
+	"ui_font_family": "Mona Sans",
 	"active_pane_modifiers": {
 		"inactive_opacity": 0.8,
 	},
@@ -76,16 +93,39 @@
 		"button": false,
 	},
 	"agent": {
+		"tool_permissions": {
+			"tools": {
+				"terminal": {
+					"always_allow": [
+						{
+							"pattern": "^deno\\s+test(\\s|$)",
+						},
+						{
+							"pattern": "^git\\s+diff(\\s|$)",
+						},
+						{
+							"pattern": "^head\\b",
+						},
+						{
+							"pattern": "^cd\\s+backend(\\s|$)",
+						},
+					],
+				},
+			},
+		},
+		"favorite_models": [],
+		"sandbox_permissions": {
+			"network_hosts": ["registry.terraform.io"],
+		},
 		"default_profile": "write",
 		"inline_assistant_model": {
 			"provider": "zed.dev",
-			"model": "claude-sonnet-4-6",
+			"model": "claude-sonnet-5-5",
 		},
 		"default_model": {
-			"enable_thinking": true,
-			"effort": "low",
-			"provider": "zed.dev",
-			"model": "claude-sonnet-4-6",
+			"enable_thinking": false,
+			"provider": "llama.cpp",
+			"model": "blackshell69/Qwen3.5-9B-distilled-coding-agentic:IQ4_NL",
 		},
 		"enabled": true,
 		"button": true,
@@ -129,6 +169,9 @@
 			"tab_size": 2,
 			"hard_tabs": false,
 		},
+		"Terraform": {
+			"formatter": "language_server",
+		},
 		"YAML": {
 			"tab_size": 2,
 			"hard_tabs": false,
@@ -169,6 +212,7 @@
 			"**/playbooks/*.yml",
 			"**playbook*.yml",
 		],
+		"Angular": ["**/*.component.html"],
 		"C": ["**.c", "**.h", "**.cc", "**.hh", "**.C", "**.H", "**.ino"],
 		"HTML": ["**.html", "**.html.tmpl", "**.ejs"],
 		"Dockerfile": ["Dockerfile", "**.dockerfile"],
@@ -229,7 +273,14 @@
 				},
 			},
 		},
-		"ansible-language-server": {
+		"terraform-ls": {
+			"initialization_options": {
+				"terraform": {
+					"path": "/usr/bin/tofu",
+				},
+			},
+		},
+		"ansible": {
 			"settings": {
 				"ansible": {
 					"path": "ansible",
