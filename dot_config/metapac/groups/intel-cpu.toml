@@ -1,6 +1,5 @@
 arch = {
 	packages = [
 		"intel-ucode",
-		"intel-undervolt",
 	]
 }

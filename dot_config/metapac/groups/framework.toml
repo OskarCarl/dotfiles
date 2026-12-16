@@ -1,0 +1,8 @@
+arch = {
+	packages = [
+		"framework-system",
+		"iio-sensor-proxy",
+		"thermald",
+		"tlp",
+	]
+}

@@ -21,6 +21,8 @@ package_manager = "yay"
 # paths starting without a / are relative to the groups folder
 # Default: None
 [hostname_groups]
-fennec = ["amd-cpu", "amd-video", "base", "desktop", "dev", "fun", "kde", "media", "non-mobile", "tools", "work"]
-minifennec = ["intel-cpu", "intel-video", "base", "desktop", "dev", "fun", "kde", "media", "mobile", "tools"]
-panda = ["amd-cpu", "amd-video", "base", "desktop", "dev", "kde", "media", "mobile", "tools", "work"]
+fennec = ["amd-cpu", "amd-video", "base", "desktop", "apps", "dev", "fun", "kde", "media", "non-mobile", "tools", "work"]
+minifennec = ["intel-cpu", "intel-video", "base", "desktop", "apps", "dev", "fun", "kde", "media", "mobile", "tools"]
+panda = ["amd-cpu", "amd-video", "base", "desktop", "apps", "dev", "kde", "media", "mobile", "tools", "work"]
+kitsune = ["intel-cpu", "intel-video", "framework", "base", "desktop", "apps", "dev", "mandara", "media", "tools", "work"]
+

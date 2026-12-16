@@ -1,0 +1,18 @@
+arch = {
+	packages = [
+		"ark",
+		"audex",
+		"filelight",
+		"k3b",
+		"kamera",
+		"kcharselect",
+		"dolphin", "kdegraphics-thumbnailers", "kio-extras", "kio-gdrive", "kio-zeroconf",
+		"partitionmanager",
+		"kgpg",
+		"koko",
+		"kwalletmanager",
+		"okular",
+		"skanpage",
+		"spectacle",
+	]
+}

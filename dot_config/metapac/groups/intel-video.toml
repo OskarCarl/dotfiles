@@ -3,6 +3,7 @@ arch = {
 		"intel-gpu-tools",
 		"intel-media-driver",
 		"libva-intel-driver",
+		"vpl-gpu-rt",
 		"vulkan-intel",
 	]
 }

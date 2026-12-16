@@ -3,11 +3,6 @@ arch = {
 		"nextcloud-talk-desktop-bin",
 		"pritunl-client-electron",
 		"python-eduvpn-client",
-		"qemu-desktop",
-		"qemu-emulators-full",
-		"tectonic",
-		"virt-manager",
-		"virtio-win",
 		"zotero",
 	]
 }

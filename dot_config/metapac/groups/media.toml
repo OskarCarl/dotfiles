@@ -2,7 +2,6 @@ arch = {
 	packages = [
 		"audacity",
 		"cdrtools",
-		"cider",
 		"cuetools",
 		"gimp",
 		"gourou",
@@ -22,6 +21,7 @@ arch = {
 		"scribus",
 		"shntool",
 		"shotcut",
+		"sonora-bin",
 		"yt-dlp",
 	]
 }

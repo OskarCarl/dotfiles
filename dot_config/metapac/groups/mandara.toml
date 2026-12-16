@@ -1,0 +1,12 @@
+arch = {
+	packages = [
+		"accountsservice",
+		"greetd", "cage",
+		"illuminanced"
+		"mandara-bin",
+		"power-profiles-daemon",
+		"udisks2",
+		"upower",
+		"xdg-desktop-portals-wlr",
+	]
+}
