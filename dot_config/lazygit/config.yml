@@ -2,4 +2,8 @@ reporting: "on"
 startuppopupversion: 1
 update:
   method: never # can be: prompt | background | never
-  days: 14 # how often an update is checked for
+gui:
+  nerdFontsVersion: "3"
+  commitGraphStyle: "detailed"
+git:
+  overrideGpg: true
