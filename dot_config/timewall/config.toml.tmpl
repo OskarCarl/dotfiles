@@ -1,15 +1,16 @@
-# Configuration file for timewall
+[geoclue]
+enable = true
+cache_fallback = true
+prefert = true
+timeout = 1000
 
-# Set your geographical location coordinates here
 [location]
 lat = {{ .location.lat }}
 lon = {{ .location.long }}
 
-# Uncomment and adjust the following section to use a custom wallpaper setter command.
-# The example uses `swww`: https://github.com/LGFae/swww.
-# [setter]
-# command = ['swww', 'img', '%f']
+[setter]
+command = ['plasma-apply-wallpaperimage', '%f']
 
-# Change how often the wallpaper is updated in daemon mode
 [daemon]
 update_interval_seconds = 300
+
