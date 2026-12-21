@@ -1,7 +1,7 @@
 arch = {
 	packages = [
-		"nbfc-git",
-		"tuned-ppd"
+		"tuned-ppd",
+		"zwift-bootstrap-bin", "wine",
 	]
 }
 

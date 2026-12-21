@@ -25,6 +25,7 @@ arch = {
 		"heimdall",
 		"htop",
 		"hwinfo",
+		"imagemagick",
 		"kubectl",
 		"languagetool",
 		"llama-cpp", "ggml-blas", "ggml-vulkan",

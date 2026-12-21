@@ -18,6 +18,7 @@ arch = {
 		"mpc",
 		"obs-studio",
 		"opencv",
+		"plezy",
 		"scribus",
 		"shntool",
 		"shotcut",
