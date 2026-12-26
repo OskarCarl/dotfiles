@@ -22,7 +22,7 @@ org.kde.datetimeEnabled=false
 org.kde.zanshinEnabled=false
 
 [Plugins][Favorites]
-plugins=krunner_services,krunner_powerdevil,Bitwarden Rbw KRunner
+plugins=krunner_services,krunner_powerdevil,bitwarden
 
 [Runners][krunner_charrunner]
 aliases=deg,longarrow,arrow,ao
