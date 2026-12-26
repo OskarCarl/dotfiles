@@ -38,6 +38,7 @@ arch = {
 		"ipython",
 		"jdk17-openjdk",
 		"jq",
+		"just",
 		"kotlin",
 		"ktlint",
 		"lazydocker-bin",
