@@ -2,6 +2,7 @@ arch = {
 	packages = [
 		"framework-system",
 		"iio-sensor-proxy",
+		"illuminanced",
 		"thermald",
 		"tlp",
 	]
