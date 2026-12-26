@@ -1,10 +1,13 @@
 arch = {
 	packages = [
 		"alsa-scarlett-gui",
+		"breeze",
+		"breeze-gtk",
 		"breeze-icons",
 		"cheat-bin",
 		"chromium-widevine",
 		"creality-print-bin",
+		"discover",
 		"drawio-desktop",
 		"euro-office-bin",
 		"fprintd",
@@ -12,9 +15,13 @@ arch = {
 		"helium-browser-bin",
 		"helvum",
 		"inter-font",
+		"kde-cli-tools",
+		"kde-gtk-config",
 		"keepassxc",
-		"libappindicator",
+		"ksshaskpass",
+		"kwallet-pam",
 		"lf",
+		"libappindicator",
 		"mission-center",
 		"mpv",
 		"neovim",
@@ -24,12 +31,13 @@ arch = {
 		"openlogi-bin",
 		"opensnitch",
 		"otf-xkcd-font",
-		"plasma-meta",
-		"plymouth-kcm",
+		"polkit-kde-agent",
 		"pulsemixer",
 		"qt5-wayland",
 		"qt5ct",
 		"qt6-wayland",
+		"skwir-bin",
+		"skwird-bin",
 		"speedcrunch",
 		"system-config-printer", "python-pysmbc", #optional
 		"thunderbird",
@@ -42,9 +50,9 @@ arch = {
 		"ttf-hack-nerd",
 		"ttf-heuristica",
 		"ttf-jetbrains-mono-nerd",
-		"ttf-ms-win11-auto", "httpdirfs", #required
 		"ttf-mona-sans",
 		"ttf-roboto",
+		"wev",
 		"wl-clipboard",
 		"xdg-desktop-portal",
 		"xorg-server",
@@ -53,6 +61,7 @@ arch = {
 		"zathura-pdf-mupdf",
 		"zed", "openbsd-netcat", #optional
 		"zen-browser-bin",
+	#	"ttf-ms-win11-auto", "httpdirfs", #required
 	]
 }
 
