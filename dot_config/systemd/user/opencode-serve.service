@@ -1,0 +1,14 @@
+[Unit]
+Description=OpenCode server (foreground, systemd user service)
+Documentation=https://opencode.ai/docs/cli/web/
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/opencode serve --hostname 127.0.0.1 --port 4096
+EnvironmentFile=/home/oskar/.config/opencode/passwd.env
+EnvironmentFile=/home/oskar/.config/opencode/serve.env
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=default.target

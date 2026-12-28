@@ -1,0 +1,32 @@
+{
+	"$schema": "https://opencode.ai/config.json",
+	"snapshots": true,
+	"experimental": {
+		"todo": true
+	},
+	"plugins": [
+		"opencode-llamacpp-provider@latest"
+	],
+	"websearch": {
+		"provider": "tavily"
+	},
+	"mcp": {
+		"servers": {
+			"github": {
+				"type": "local",
+				"command": [
+					"github-mcp-server",
+					"stdio",
+					"--read-only"
+				],
+				"environment": {
+					"GITHUB_PERSONAL_ACCESS_TOKEN": "{file:~/.config/opencode/github_pat}"
+				}
+			}
+		}
+	},
+	"policies": [
+		{ "action": "tool.use", "resource": "shell:git push *", "effect": "deny" },
+		{ "action": "tool.use", "resource": "shell:git status *", "effect": "allow" }
+	]
+}
